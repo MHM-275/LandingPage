@@ -1,0 +1,89 @@
+/* HERO SECTION */
+.hero {
+    background-image: url('images/bakgrnd.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    height: 100vh;
+
+    color: white;
+    display: flexbox;
+    flex-direction: column;
+    align-items :   center;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 60px;
+}
+
+.navbar {
+    background-color: black;
+    border-radius: 5px;
+}
+.nav-links {
+    background-color: black;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.logo a {
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+}
+
+.nav-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
+
+/* HERO CONTENT */
+.hero-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 40px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    max-width: 600px;
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+/* BUTTON */
+/* .btn {
+    padding: 12px 25px;
+    background-color: #ff7a00;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+} */
+    
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: white;
+    color: black;
+    text-decoration: none;
+    margin-top: 20px;
+}
